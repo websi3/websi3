@@ -38,7 +38,6 @@ I'm a Bug Bounty Hunter, Penetration Tester, and Security Tools Developer passio
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
 
 **Security Tools**
@@ -56,15 +55,6 @@ I'm a Bug Bounty Hunter, Penetration Tester, and Security Tools Developer passio
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
-
-## 🚀 Featured Projects
-
-### 🔹 Vulnerability Scanner for Compliance Assessment Automation
-
-Automated vulnerability scanning, compliance assessment, evidence collection, and security reporting.
-
-[View Project](https://github.com/PHPCreation/VulnerabilityScannerforComplianceAssessmentAutomation)
-
 ### 🔹 Security Tools Development
 
 Building custom security tools, automation scripts, and vulnerability research utilities.
